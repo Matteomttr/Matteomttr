@@ -118,6 +118,6 @@ Ajoute un bloc par projet ci-dessous, même format
 
 </div> -->
 
-<p align="center">
-  <h3>coucou c moi</h3>
-</p>
+<div align="center">
+  <h3>Hey, I’m the developer of The Wild West. The only cowboy who accepts that times are changing, but moves around on horseback. 🤠​🇫🇷</h3>
+</div>
